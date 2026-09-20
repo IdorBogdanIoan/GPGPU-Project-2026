@@ -72,7 +72,3 @@ models/
 - Declarations shared between `.cpp` and `.cu` translation units must stay declarations only — inline stub bodies in the header cause an ODR violation against the CUDA implementations.
 - Every CUDA call is wrapped in an error check; a silent kernel failure shows up as objects freezing rather than as a crash.
 - If behaviour does not match the source after an edit, verify the build actually relinked — a stale binary can keep running unnoticed.
-
-## License
-
-MIT
